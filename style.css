@@ -1,0 +1,323 @@
+/* 1. Reset & Box Model */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: #111827;
+  background-color: #090D16;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Accessibility: High-visibility keyboard focus ring */
+a:focus-visible {
+  outline: 3px solid #34D399;
+  outline-offset: 3px;
+}
+
+/* 2. Header & Navigation */
+.site-header {
+  background-color: #070A10;
+  padding: 18px 0;
+  border-bottom: 1px solid #064E3B;
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  color: #F9FAF8;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #34D399;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #E5E7EB;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.nav-links a:hover {
+  color: #34D399;
+}
+
+/* 3. Hero Section */
+.hero {
+  background: radial-gradient(circle at 75% 40%, #063729 0%, #090D16 65%);
+  color: #F9FAF8;
+  padding: 72px 0 88px;
+  border-bottom: 2px solid #065F46;
+}
+
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 44px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.eyebrow {
+  color: #34D399;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 {
+  font-size: clamp(32px, 4.8vw, 48px);
+  font-weight: 900;
+  line-height: 1.12;
+  margin-bottom: 18px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #D1D5DB;
+  margin-bottom: 28px;
+}
+
+.hero-image {
+  flex: 1.1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  border-radius: 12px;
+  border: 2px solid #10B981;
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #059669;
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.45);
+}
+
+.btn-primary:hover {
+  background-color: #047857;
+  transform: translateY(-2px);
+}
+
+/* 4. Information Section (4 Factions) */
+.info-section {
+  padding: 72px 0 88px;
+  text-align: center;
+  background-color: #F8FAFC;
+}
+
+.info-section h2 {
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 900;
+  color: #0F172A;
+  margin-bottom: 48px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.card {
+  max-width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-img {
+  width: 180px;
+  height: 180px;
+  border: 3px solid #059669;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(5, 150, 105, 0.35);
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 6px;
+}
+
+.card p {
+  color: #334155; /* High contrast slate for accessibility */
+  font-size: 15px;
+}
+
+/* 5. Quote Section */
+.quote-section {
+  background-color: #1E293B;
+  padding: 84px 0;
+  border-top: 2px solid #065F46;
+  border-bottom: 2px solid #065F46;
+}
+
+.quote-wrapper {
+  max-width: 840px;
+}
+
+blockquote p {
+  font-size: clamp(22px, 3.4vw, 32px);
+  font-weight: 300;
+  font-style: italic;
+  color: #F1F5F9;
+  margin-bottom: 18px;
+}
+
+blockquote footer {
+  text-align: right;
+  font-size: 19px;
+  font-weight: 700;
+  color: #34D399;
+}
+
+blockquote cite {
+  font-style: normal;
+}
+
+/* 6. Call to Action Section */
+.cta-section {
+  padding: 80px 0;
+  background-color: #F8FAFC;
+}
+
+.cta-banner {
+  background: linear-gradient(135deg, #064E3B 0%, #047857 100%);
+  color: #FFFFFF;
+  border-radius: 12px;
+  padding: 44px 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 12px 28px rgba(6, 78, 59, 0.25);
+}
+
+.cta-text h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.cta-text p {
+  color: #ECFDF5;
+  font-size: 17px;
+}
+
+.btn-outline {
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+.btn-outline:hover {
+  background-color: #FFFFFF;
+  color: #064E3B;
+}
+
+/* 7. Footer */
+.site-footer {
+  background-color: #070A10;
+  color: #CBD5E1;
+  text-align: center;
+  padding: 32px 16px;
+  font-size: 15px;
+  border-top: 1px solid #064E3B;
+}
+
+/* 8. Mobile & Tablet Responsiveness */
+@media (max-width: 768px) {
+  .nav-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 24px;
+  }
+}
